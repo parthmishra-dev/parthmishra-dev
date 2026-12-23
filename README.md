@@ -25,3 +25,14 @@ A full-stack property listing web application built with Node.js, Express, Mongo
 
 - [LinkedIn](https://www.linkedin.com/in/parth-mishra-41968034a)
 - [GitHub](https://github.com/parthmishra-dev)
+
+## More Projects
+
+- **[HR Workflow Designer](https://github.com/parthmishra-dev/hr-workflow-designer)** — Visual HR workflow builder for onboarding, approvals and internal process automation (React, TypeScript, Tailwind CSS, React Flow).
+- **[Merchant Churn Dashboard](https://github.com/parthmishra-dev/merchant-churn-dashboard)** — Dashboard to identify merchant churn risk and recommend next actions. [Live demo](https://merchant-churn-dashboard.vercel.app)
+- **[ShopX E-commerce](https://github.com/parthmishra-dev/shopx-ecommerce)** — E-commerce website built with Node.js, Express, EJS and CSS.
+
+## Contact
+
+- Email: Parth.mishraa862@gmail.com
+- LinkedIn: https://www.linkedin.com/in/parth-mishra-41968034a
