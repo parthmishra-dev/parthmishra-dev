@@ -23,7 +23,7 @@ A full-stack property listing web application built with Node.js, Express, Mongo
 
 ## Connect
 
-- [LinkedIn](https://www.linkedin.com/in/parth-mishra-41968034a)
+- [LinkedIn](https://www.linkedin.com/in/parth-mishra-dev)
 - [GitHub](https://github.com/parthmishra-dev)
 
 ## More Projects
@@ -35,4 +35,4 @@ A full-stack property listing web application built with Node.js, Express, Mongo
 ## Contact
 
 - Email: Parth.mishraa862@gmail.com
-- LinkedIn: https://www.linkedin.com/in/parth-mishra-41968034a
+- LinkedIn: https://www.linkedin.com/in/parth-mishra-dev
