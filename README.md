@@ -9,7 +9,11 @@ Final-year B.Tech CSE student at SRM Institute of Science and Technology (Class 
 - **Data & AI:** Pandas, NumPy, Scikit-learn, Gemini API
 - **Core:** Data Structures & Algorithms (DSA)
 
-## Featured Project
+## Featured Projects
+
+### [GitHubX](https://github.com/parthmishra-dev/githubx)
+
+An AI-powered developer collaboration platform built with React, Node.js, Express, MongoDB, and Gemini, organized as separate frontend and backend applications with Docker Compose support.
 
 ### [StayNest](https://github.com/parthmishra-dev/staynest)
 
