@@ -1,6 +1,6 @@
 # Hi, I'm Parth Mishra
 
-Final-year B.Tech CSE student at SRM Institute of Science and Technology (Class of 2027), CGPA 9.1. Full-stack developer interested in AI and Generative AI.
+Final-year B.Tech CSE student at SRM Institute of Science and Technology (Class of 2027), CGPA 9.1.
 
 ## Skills
 
@@ -8,6 +8,7 @@ Final-year B.Tech CSE student at SRM Institute of Science and Technology (Class 
 - **Web Development:** React, Node.js, Express, MongoDB, FastAPI
 - **Data & AI:** Pandas, NumPy, Scikit-learn, Gemini API
 - **Core:** Data Structures & Algorithms (DSA)
+- **DevOps & Tools:** Docker, GitHub Actions, Git, GitHub
 
 ## Featured Projects
 
